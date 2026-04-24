@@ -1,13 +1,4 @@
-# [A[B[D[D[C open_source
+# opensource
 
-Hello World!
-:
-
-
-
-
-
-
-[C[D
-
+Hello Cnu!
 
